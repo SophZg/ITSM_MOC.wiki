@@ -1,10 +1,4 @@
----
-tags: 
-aliases: 
-  - 
-cssclass: 
----
-Links: [[INDEX]]
+Links: [[HOME]]
 
 ---
 #### [[ITSM Tool Business Care]]

@@ -1,11 +1,12 @@
+
 #  About PSC ITSM
 Provision of Information Technology Service Management (ITSM) within the Public Service Commission of Canada (PSC)
 
 ---
-### What We Do
+### **What We Do**
 As part of the Information Technology Services Directorate (ITSD), the Information Technology Service Management (ITSM) team is responsible for the planning, delivery, operations and control of change management, coordination with Shared Services Canada (SCC) and management of IT assets. 
 
-### Our teams
+### Our Teams
 lorem ipsum (table of directory?)
 
 
@@ -15,7 +16,7 @@ lorem ipsum (table of directory?)
 
 
 
-### Our Roles
+### **Our Roles**
 [[Change Management]]
 > - Prepare, coordinate and facilitate weekly Change Advisory Board (CAB) meetings with all Information Technology Services Directorate (ITSD) team leads to discuss and approve Requests for Change (RFC).
 > - Prepare, coordinate and facilitate ad Ad hoc and/or an Emergency CAB (eCAB) meetings. 
@@ -47,7 +48,6 @@ To get started, browse the following directories to learn about the services ava
   - [[Change Management]] related to CAB
   - [[ITSM Tool Business Care]]
   - [[Incident Management]]
-
 
 
 ### Common Requests (or title it Working with the ITSM)

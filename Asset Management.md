@@ -1,20 +1,13 @@
----
-tags:
-aliases: 
-  - 
-cssclass:
----
-
-Links: [[INDEX]]
+Links: [[HOME]]
 
 ---
 
 #### [[Asset Management]]
 ---
-### Objectives
+### **Objectives**
 > Asset Management involves the process of developing and/or acquiring IT assets and their enhancements or maintenance. Processes in this group include acquire and maintain application software, plan and approve hardware asset, enable operation and approve use of IT resources, and manage service and program licenses.
 
-### **Our Roles and Responsibilities**:
+### **Our Roles and Responsibilities**
 > - Prepare, coordinate and facilitate a bi-weekly Business Operations meeting with SSC SDMs and PSC team leads to go over our BRDs
 > - Create and update all PSC Business Requirement Documents (BRDs) and submit to SSC SDM
 > - Develop Software Asset Management Documentations  (SAM Documents)

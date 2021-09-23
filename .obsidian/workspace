@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Change Management.md",
+            "file": "Home.md",
             "mode": "source"
           }
         }
@@ -76,7 +76,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Change Management.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Change Management.md"
+                "file": "Home.md"
               }
             }
           },
@@ -141,6 +141,7 @@
   },
   "active": "fe391eef41647b0f",
   "lastOpenFiles": [
+    "Home.md",
     "Change Management.md",
     "Incident Management.md",
     "ITSM Tool Business Care.md",

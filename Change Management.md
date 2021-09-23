@@ -1,20 +1,13 @@
----
-tags:
-aliases: 
-  - 
-cssclass:
----
-
-Links: [[INDEX]]
+Links: [[HOME]]
 
 ---
 
 #### [[Change Management]]
 ---
-### Objectives
+### **Objectives**
 >The goal of Change Management is to ensure that standardized methods and procedures are used for the efficient and prompt handling of all changes, to minimize the impact of change-related incidents and improve day-to-day operations. Our team participate in the *collaborative evaluation and planning* (or use our team evaluates and plans the change processes) of the change processes to ensure that if a change is made, it is done efficiently by following established procedures. 
 
-### Our Roles and Responsibilities :
+### **Our Roles and Responsibilities**
 > - Prepare, coordinate and facilitate a weekly Change Advisory Board meeting with all ITSD team leads to discuss and approve Requests for Change (RFCs)
 > - Prepare, coordinate and facilitate ad Ad hoc and/or an Emergency CAB meetings. 
 >  - Manage Change Management mailbox
