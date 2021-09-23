@@ -23,7 +23,7 @@ email:   [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)
 >  - Manage remedy Ticketing System (change management group)
 ---
 
-### Scope of Change Management
+# Scope of Change Management
 The CHM process scope will cover all IT Services and Configuration Items (CI) in production environment.  A configuration item (CI) is a service asset that needs to be managed in order to deliver an IT service.
 
 Other possible changes that are not in scope include the following:
@@ -36,7 +36,7 @@ Other possible changes that are not in scope include the following:
 
 ---
 
- ### Service Catalogue
+ # Service Catalogue
 
  #### Step 1: Owner submits a RFC to Change Management
 - For all in-scope changes to be initiated.  A Change Owner in ITSD must create a  formal **Request for a Change (RFC)** on behalf of the business unit/ or on behalf of their own functional unit to address a change. 
@@ -59,25 +59,24 @@ Other possible changes that are not in scope include the following:
 -    The Change Owner coordinates the deployment of the planned changes and ensures that deviations are detected and corrected.
 -    After the change is complete, or if it fails to be completed in time, it is reviewed in the weekly CAB meeting. The RFC Tracker is updated. If the change is successful, it is formally closed.
 
+### Flowchart for RFCs
+ ![](--uploads/Pasted%20image%2020210923140303.png)
    
 ---
 
-### GCDocs Documentation and Tools:
-- 
+# GCDocs
+### Documentation and Resources
 - Change Advisory Board (CAB)  to approve Requests for Change (RFC)
 	-  [CAB Meeting](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12138044) for Reports and Trackers as well as SSC RFC Weekly Reports
 	- [RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11937058) List of RFCs submitted for 2020-2021
 		- Preview:
-### Resources and Templates
+### Tools and Templates
 -   [RFC Template]([https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
 -   [PSC ITSD Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
 
 ---
 
-#### Flowchart for RFCs
- ![](--uploads/Pasted%20image%2020210923140303.png)
- 
----
+
 
 ### Helpful Tips
 - Before submitting a RFC to Change Management. Please ensure that **all required information are provided**. Incomplete or incorrect RFC will be returned by Changement Management to the owner with a reason for the rejection. 
