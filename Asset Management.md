@@ -1,0 +1,62 @@
+---
+tags:
+aliases: 
+  - 
+cssclass:
+---
+
+Links: [[INDEX]]
+
+---
+
+#### [[Asset Management]]
+---
+### Objectives
+> Asset Management involves the process of developing and/or acquiring IT assets and their enhancements or maintenance. Processes in this group include acquire and maintain application software, plan and approve hardware asset, enable operation and approve use of IT resources, and manage service and program licenses.
+
+### **Our Roles and Responsibilities**:
+> - Prepare, coordinate and facilitate a bi-weekly Business Operations meeting with SSC SDMs and PSC team leads to go over our BRDs
+> - Create and update all PSC Business Requirement Documents (BRDs) and submit to SSC SDM
+> - Develop Software Asset Management Documentations  (SAM Documents)
+>  - Develop Hardware Asset Management Documentations (HAM Documents)
+>  - Create and develop IT Software Renewal Processes Approvals
+>  - Purchase new Software
+>  - Purchase new IT hardware assets
+> - Renew all software maintenance contracts
+> - Renew and create all SLAs, SAs and RA
+> - Renew memorandum of understanding (MOU) between PSC and other departments (SSC, TBS, PSPC, HC etc.)
+> - Maintain different site portals by assigning and revoking licenses to the clients (Adobe CC, Jira, Intellij, Microsoft Volume Licensing, etc.)
+> - Establish communication between PSC with other departments and all our vendors via emails, phone calls and in person. 
+> - Interact with our end user PSC clients via PSC communication platforms (Outlook, MS Teams, phone calls, in person etc.) on a day to day basis
+> - Collaborate with internal teams such as Sector Management Services (SMS), Finance, Procurement, DTA, Admins Teams etc.
+> - Conduct analysis of new hardware and software assets (to ensure their suitability with the PSC environment)  before granting technical approvals
+> - Provide technical approvals for all new or existing IT equipment or software
+> - Manage IT Asset management mailbox
+
+
+---
+### Contact
+- email: 
+
+### Service Catalogue
+### GCDocs Ressources
+- PSC bi-weekly Business Operations meeting with SSC, SDMS to go over Business Requirements Documents (BRD)
+	- [Business Operations Meeting-Partnership Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397639&objAction=browse&sort=name&viewType=1) partnership folder that includes monthly reports, BRDs, Operational Meetings, Questionnaires for partners, archives (RDIMS) etc.
+-  Business Requirements Documents (BRD) to be submitted to SSC SDM
+	-  [BRD Folders](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2058484&objAction=browse&sort=name&viewType=1)
+	-  [BRD tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11109554)
+
+  	- Microsoft Training Feb 2021
+	- [[Rattan deliverables]]
+	- [[12 SLSA Categories]]
+	- I[[CMO-RFAD]] Request for Asset
+	- [[IT-CMO-SDC]] System Decommissioning
+	- [[Office 365 pilot group]]
+	- [[PSC IT Tier Support Levels]]
+	- [[PSC Software List]]
+	- [[PSC Software Maintenance Lifecycle]]
+	- [[SAM Costs]]
+	- [[Software application field definitions]]
+	- [[Software Inventory plan]]
+	- [[Software Outreach Email]]
+
