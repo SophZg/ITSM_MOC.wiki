@@ -34,6 +34,8 @@ Other possible changes that are not in scope include the following:
 - New technology intakes.
 - Changes at an operational level such as repair to printers or other routine service components.
 
+---
+
  ### Service Catalogue
 
  #### Step 1: Owner submits a RFC to Change Management
@@ -70,10 +72,12 @@ Other possible changes that are not in scope include the following:
 -   [RFC Template]([https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
 -   [PSC ITSD Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
 
+---
+
 #### Flowchart for RFCs
  ![](--uploads/Pasted%20image%2020210923140303.png)
  
-
+---
 
 ### Helpful Tips
 - Before submitting a RFC to Change Management. Please ensure that **all required information are provided**. Incomplete or incorrect RFC will be returned by Changement Management to the owner with a reason for the rejection. 
