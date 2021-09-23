@@ -1,0 +1,153 @@
+{
+  "main": {
+    "id": "9a892765c9065f45",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe391eef41647b0f",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Change Management.md",
+            "mode": "source"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fe22b8b14a54a123",
+    "type": "split",
+    "children": [
+      {
+        "id": "e3eea63e445ba167",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e250037740275b75",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "e937653129939da0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "4dcee13cc3c7f298",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 220
+  },
+  "right": {
+    "id": "1bd8250f93394c98",
+    "type": "split",
+    "children": [
+      {
+        "id": "acfbd25175061d15",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea392fe7ceb6bc38",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Change Management.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "0242ab53652ee7b0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "eb84fc68e9accc54",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Change Management.md"
+              }
+            }
+          },
+          {
+            "id": "70f2daa4c3e261fd",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {}
+            }
+          },
+          {
+            "id": "c83bf51906a87b7a",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {}
+            }
+          },
+          {
+            "id": "b5ca00b6533c8927",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "fe391eef41647b0f",
+  "lastOpenFiles": [
+    "Change Management.md",
+    "Incident Management.md",
+    "ITSM Tool Business Care.md",
+    "INDEX.md",
+    "Asset Management.md",
+    "Untitled.md",
+    "Change Management (ChM).md",
+    "Pasted image 20210922120708.png.md"
+  ]
+}
