@@ -39,7 +39,7 @@ Other possible changes that are not in scope include the following:
  # Common Requests
 
 
-### How to Make Request for Change (RFC)
+### How to Make a New Request for Change (RFC)
 #### Input and Output
 
  ##### Stage 1: Owner submits a RFC to Change Management
