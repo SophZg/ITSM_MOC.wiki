@@ -36,9 +36,13 @@ Other possible changes that are not in scope include the following:
 
 ---
 
- # Service Catalogue
+ # Common Requests
 
- #### Step 1: Owner submits a RFC to Change Management
+
+### How to Make Request for Change (RFC)
+#### Input and Output
+
+ ##### Stage 1: Owner submits a RFC to Change Management
 - For all in-scope changes to be initiated.  A Change Owner in ITSD must create a  formal **Request for a Change (RFC)** on behalf of the business unit/ or on behalf of their own functional unit to address a change. 
 	- The [Change Configuration Control Form Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/12275945) is used for normal RFCs and provides guidance on the required information. 
 	- A RFC needs to include details of the proposed change. For more information regarding RFC, refer to [PSC ITSD Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
@@ -47,21 +51,38 @@ Other possible changes that are not in scope include the following:
 - Once the Change Owner performs an assessment of the change and provided the appropriate information in the RFC, the RFC document must be submitted to Change Management via the generic address [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)
 	-  Please ensure that **all required information are provided**. Incomplete or incorrect RFC will be returned by Changement Management to the owner with a reason for the rejection. 
 
-#### Step 2:  RFC must be validated by Change Management
+##### Stage 2:  RFC validated by Change Management
 - A Change Manager from Change Management logs in the RFC in the RFC Tracker and allocates an identification number to the RFC. 
 - If a RFC is deemed valid by the Changer Manager, a notification will be sent to the owner to inform them that the RFC is scheduled for review and authorization by the Change Advisory Board (CAB).
 - The owner must present the RFC at the CAB's weekly Meeting. 
 
-#### Step 3: RFC must be authorized by CAB 
+##### Stage 3: RFC authorized by CAB 
   - The CAB reviews the upcoming RFCs, establishes priorities, and provides authorization. If the change is not authorized, it is sent for review and closure. If additional assessments are required, the RFC is returned for assessment together with the rationale for this.
 
-#### Step 4: Owner coordinates deployment of the changes and closes the change record
+##### Stage 4: Owner coordinates deployment of the changes and closes the change record
 -    The Change Owner coordinates the deployment of the planned changes and ensures that deviations are detected and corrected.
 -    After the change is complete, or if it fails to be completed in time, it is reviewed in the weekly CAB meeting. The RFC Tracker is updated. If the change is successful, it is formally closed.
 
-### Flowchart for RFCs
+
+#### RFC  Flowchart
  ![](--uploads/Pasted%20image%2020210923140303.png)
+ 
+#### Who Can Request?
+Any employee of the PSC
+ 
+#### Standard
+All RFC must be submitted before Thursday at noon, to be presented at the CAB meeting the following week. 
+#### Related Documents
+[Request for Change Form Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/12275945) is used for normal RFCs and provides guidance on the required information. 
+[PSC ITSD Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
+[CAB Meeting](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12138044) for Reports and Trackers as well as SSC RFC Weekly Reports
+[RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11937058) List of RFCs submitted for 2020-2021
    
+### Support Contact
+ITSM CET/CAB (CFP/PSC)
+ [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)
+
+
 ---
 
 # GCDocs
