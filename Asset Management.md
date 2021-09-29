@@ -3,6 +3,8 @@ Links: [[HOME]]
 ---
 
 #### [[Asset Management]]
+email: [cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca)
+
 ---
 ### **Objectives**
 > Asset Management involves the process of developing and/or acquiring IT assets and their enhancements or maintenance. Processes in this group include acquire and maintain application software, plan and approve hardware asset, enable operation and approve use of IT resources, and manage service and program licenses.
@@ -28,11 +30,21 @@ Links: [[HOME]]
 
 
 ---
-### Contact
-- email: 
-
 ### Service Catalogue
-### GCDocs Ressources
+
+### Common Requests
+#### Related Documents
+- Asset Management:   [GCDocs Asset Management Folder]](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/397636)
+- Software Asset Management (SAM) Training :   [GCDocs Training SAM fodler](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137085)
+- Hardware Asset Management (HAM) Training:  [GCDocs  Training HAM folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137961)
+- Software Asset Management (SAM) Procurement [GCDocs SAM Procurement Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12359084) contains all software related documentation classified by fiscal year
+- 
+
+### Support Contact
+ITSM GMTI/ITAM (CFP/PSC)
+[cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca)
+  
+  ### GCDocs Ressources
 - PSC bi-weekly Business Operations meeting with SSC, SDMS to go over Business Requirements Documents (BRD)
 	- [Business Operations Meeting-Partnership Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397639&objAction=browse&sort=name&viewType=1) partnership folder that includes monthly reports, BRDs, Operational Meetings, Questionnaires for partners, archives (RDIMS) etc.
 -  Business Requirements Documents (BRD) to be submitted to SSC SDM
