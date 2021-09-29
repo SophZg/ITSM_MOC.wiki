@@ -39,7 +39,7 @@ Other possible changes that are not in scope include the following:
  # Common Requests
 
 
-### How to Make a New Request for Change (RFC)
+### How to Make Request for Change (RFC)
 #### Input and Output
 
  ##### Stage 1: Owner submits a RFC to Change Management
@@ -78,6 +78,20 @@ All RFC must be submitted before Thursday at noon, to be presented at the CAB me
 [CAB Meeting](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12138044) for Reports and Trackers as well as SSC RFC Weekly Reports
 [RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11937058) List of RFCs submitted for 2020-2021
    
+ ---
+### How to Make a Request for Decommissioning 
+#### Related 
+           
+
+"Asset Decommissioning" can be accessed via the following link: [https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/398741](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/398741)
+
+           
+
+"ARC - Old Technology Outtake Template_EN.pptx" can be accessed via the following link: [https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12816398](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12816398)
+
+
+
+---
 ### Support Contact
 ITSM CET/CAB (CFP/PSC)
  [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)
