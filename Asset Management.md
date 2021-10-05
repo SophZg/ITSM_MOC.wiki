@@ -42,8 +42,7 @@ Hardware (HAM)
 
 
 ---
-### Common Requests
-#### Related Documents
+### Related Documents
 - Asset Management:   [GCDocs Asset Management Folder]](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/397636)
 - Software Asset Management (SAM) Training :   [GCDocs Training SAM fodler](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137085)
 - Hardware Asset Management (HAM) Training:  [GCDocs  Training HAM folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137961)
