@@ -35,6 +35,11 @@ Other possible changes that are not in scope include the following:
 - Changes at an operational level such as repair to printers or other routine service components.
 
 ---
+### GCDocs Quick Access 
+[CAB Documentation](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397950&objAction=browse&viewType=1)
+[RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=10511817&objAction=browse&viewType=1)
+[RFC Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
+[SSC Weekly Reports](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2060025&objAction=browse&viewType=1)
 
  # Common Requests
 
@@ -80,7 +85,7 @@ All RFC must be submitted before Thursday at noon, to be presented at the CAB me
    
  ---
 ### How to Make a Request for Decommissioning 
-#### Related 
+#### Related Document
            
 
 "Asset Decommissioning" can be accessed via the following link: [https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/398741](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/398741)
