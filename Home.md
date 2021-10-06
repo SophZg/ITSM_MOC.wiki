@@ -50,17 +50,6 @@ To get started, browse the following directories to learn about the services ava
   - [[Incident Management]]
 
 
-### Common Requests (or title it Working with the ITSM)
-Below is a list of common requests when working with the ITSM:
-- [[Asset Management]]
-	- 	[[IT approval]]
-- [[Change Management]]
-	- [Changement Management ChM Practice Guides](Change%20Management.md#Changement%20Management%20ChM%20Practice%20Guides)
-	- lorem ipsum: backlink to RFC flowchart, 
-	- CAB meeting agenda
-- brainstorming
-
-
 #### Acronyms
 Below are a list of common acronyms in alphabetical order: 
 
