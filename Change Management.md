@@ -36,7 +36,8 @@ Other possible changes that are not in scope include the following:
 
 ---
 ### GCDocs Quick Access 
-[CAB Documentation](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397950&objAction=browse&viewType=1)
+[Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
+[CAB Documents](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397950&objAction=browse&viewType=1)
 [RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=10511817&objAction=browse&viewType=1)
 [RFC Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
 [SSC Weekly Reports](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2060025&objAction=browse&viewType=1)
@@ -115,8 +116,6 @@ ITSM CET/CAB (CFP/PSC)
 -   [PSC ITSD Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
 
 ---
-
-
 
 ### Helpful Tips
 - Before submitting a RFC to Change Management. Please ensure that **all required information are provided**. Incomplete or incorrect RFC will be returned by Changement Management to the owner with a reason for the rejection. 

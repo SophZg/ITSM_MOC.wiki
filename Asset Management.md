@@ -31,46 +31,41 @@ email: [cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca)
 
 ---
 ### Service Catalogue 
-Software (SAM)
-- [Software Contract Renewal Tracking Sheet](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11865284)
-- [Existing Software Support Renewal Maintenance Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11808406)
-- [Extra Software License Purchase Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11805781)
-- [New Software Request](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11809819)
-- [Cloud Software Support Maintenance Renewal](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11805780)
+Asset Management:   [GCDocs Asset Management Folder]](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/397636)
 
-Hardware (HAM)
+- [Software (SAM) Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=9927389&objAction=browse&viewType=1)
+	-  [SAM Procurement Documentation Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12359084) contains all software related documentation classified by fiscal year
+	- [Software Contract Renewal Tracking Sheet](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11865284)
+	- [Existing Software Support Renewal Maintenance Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11808406)
+	- [Extra Software License Purchase Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11805781)
+	- [New Software Request](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11809819)  for new software purchase
+	- [Cloud Software Support Maintenance Renewal](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11805780)
+	- [Software Renewal Approvals](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objaction=overview&objid=10766689)
+
+- [Hardware (HAM) Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=9927995&objAction=browse&viewType=1)
+	- [Hardware Procurement Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11810696)
+	- [Business Operations Meeting-Partnership Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397639&objAction=browse&sort=name&viewType=1) PSC bi-weekly Business Operations meeting with SSC SDMS and PSC team leads
+		-  Business Requirements Documents (BRD) to be submitted to SSC SDM
+			-  [BRD Folders](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2058484&objAction=browse&sort=name&viewType=1)
+			-  [BRD tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11109554)
+			- [BRD Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11807709)
+			- [BRD Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/10293096)
+			- [BRD Tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11574539)
+	- [SLA Renewal Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11807710)
+	- [Memorandum of understanding (MOU) Renewal](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=1724665&objAction=browse&viewType=1)
+	- [Pre-approved IT Equipment](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11236933)
 
 
----
-### Related Documents
-- Asset Management:   [GCDocs Asset Management Folder]](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/397636)
-- Software Asset Management (SAM) Training :   [GCDocs Training SAM fodler](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137085)
-- Hardware Asset Management (HAM) Training:  [GCDocs  Training HAM folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137961)
-- Software Asset Management (SAM) Procurement [GCDocs SAM Procurement Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12359084) contains all software related documentation classified by fiscal year
-- 
+- Training
+	- Software Asset Management (SAM) Training :   [GCDocs Training SAM fodler](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137085)
+	- Hardware Asset Management (HAM) Training:  [GCDocs  Training HAM folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137961)
+
+
+
 ---
 ### Support Contact
 ITSM GMTI/ITAM (CFP/PSC)
 [cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca)
   
-  ### GCDocs Ressources
-- PSC bi-weekly Business Operations meeting with SSC, SDMS to go over Business Requirements Documents (BRD)
-	- [Business Operations Meeting-Partnership Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397639&objAction=browse&sort=name&viewType=1) partnership folder that includes monthly reports, BRDs, Operational Meetings, Questionnaires for partners, archives (RDIMS) etc.
--  Business Requirements Documents (BRD) to be submitted to SSC SDM
-	-  [BRD Folders](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2058484&objAction=browse&sort=name&viewType=1)
-	-  [BRD tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11109554)
 
-  	- Microsoft Training Feb 2021
-	- [[Rattan deliverables]]
-	- [[12 SLSA Categories]]
-	- I[[CMO-RFAD]] Request for Asset
-	- [[IT-CMO-SDC]] System Decommissioning
-	- [[Office 365 pilot group]]
-	- [[PSC IT Tier Support Levels]]
-	- [[PSC Software List]]
-	- [[PSC Software Maintenance Lifecycle]]
-	- [[SAM Costs]]
-	- [[Software application field definitions]]
-	- [[Software Inventory plan]]
-	- [[Software Outreach Email]]
 
