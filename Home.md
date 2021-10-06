@@ -33,7 +33,7 @@ lorem ipsum (table of directory?)
 >  - Purchase new Software.
 >  - Purchase new IT hardware assets.
 > - Renew all software maintenance contracts.
-> - Renew and create all SLAs, SAs and RA.
+> - Renew and create all  Software License Agreements (SLAs), SAs and RA.
 > - Renew memorandum of understanding (MOU) between PSC and other departments (SSC, TBS, PSPC, HC etc.).
 > - Maintain different site portals by assigning and revoking licenses to the clients (Adobe CC, Jira, Intellij, Microsoft Volume Licensing, etc.).
 > - Establish communication between PSC with other departments and all our vendors via emails, phone calls and in person. 
@@ -57,8 +57,12 @@ Below are a list of common acronyms in alphabetical order:
 
 - Business Required Documents (BRD)
 - Change Advisory Board (CAB)
+- IT Asset Management (ITAM)
 - Information Technology Services Directorate (ITSD)
 - Information Technology Service Management (ITSM)
+- Memorandum Of Understanding (MOU)
 - Public Service Commission of Canada (PSC)
 - Service Delivery Management (SDM)
+- Software License Agreement (SLA)
+- Sector Management Services (SMS)
 - Shared Services Canada (SCC)
