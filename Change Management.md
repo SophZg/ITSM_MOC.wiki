@@ -34,13 +34,12 @@ Other possible changes that are not in scope include the following:
 - [Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
 	- [CAB Documents](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397950&objAction=browse&viewType=1)
 	-  [CAB Meeting](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12138044) for Reports and Trackers as well as SSC RFC Weekly Reports
-
+	- [RFC Lists](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11937058) List of RFCs submitted for 2021-2022
 	- [RFC Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
 	- [SSC Weekly Reports](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2060025&objAction=browse&viewType=1)
 
 - Change Advisory Board (CAB)  to approve Requests for Change (RFC)
 	
-	- [RFC Lists](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11937058) List of RFCs submitted for 2021-2022
 		
 - Tools and Templates
 	-   [RFC Template]([https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
