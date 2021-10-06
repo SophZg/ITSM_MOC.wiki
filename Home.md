@@ -42,7 +42,7 @@ lorem ipsum (table of directory?)
 > - Conduct analysis of new hardware and software assets (to ensure their suitability with the PSC environment)  before granting technical approvals.
 > - Provide technical approvals for all new or existing IT equipment or software.
 > - Manage IT Asset management mailbox.
-> -
+> - Manage the Asset Decommissioning Process
 
 ### Get Started
 To get started, browse the following directories to learn about the services available. 
