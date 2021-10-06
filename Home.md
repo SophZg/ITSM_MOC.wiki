@@ -12,7 +12,7 @@ lorem ipsum (table of directory?)
 
 | Department| Name | Role | Contact Info |
 | ----------- | ---- | ---- | ------------ |
-| lorem ipsum | --   | --   | --            |
+| IT A | --   | --   | --            |
 
 
 
