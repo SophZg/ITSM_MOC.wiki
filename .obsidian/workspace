@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Change Management.md",
+            "file": "Asset Management.md",
             "mode": "source"
           }
         }
@@ -76,7 +76,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Change Management.md",
+                "file": "Asset Management.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Change Management.md"
+                "file": "Asset Management.md"
               }
             }
           },
@@ -141,9 +141,9 @@
   },
   "active": "fe391eef41647b0f",
   "lastOpenFiles": [
+    "Asset Management.md",
     "Change Management.md",
     "Home.md",
-    "Asset Management.md",
     "Incident Management.md",
     "ITSM Tool Business Care.md",
     "Untitled.md",

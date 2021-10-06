@@ -12,9 +12,8 @@ email: [cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca)
 ### **Objectives**
 > Asset Management involves the process of developing and/or acquiring IT assets and their enhancements or maintenance. Processes in this group include acquire and maintain application software, plan and approve hardware asset, enable operation and approve use of IT resources, and manage service and program licenses.
 
-
-
 ---
+
 ### Service Catalogue 
 - [Software Contract Renewal Tracking Sheet](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11865284)
 - [BRD Tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11574539)
