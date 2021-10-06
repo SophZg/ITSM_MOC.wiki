@@ -17,7 +17,7 @@ lorem ipsum (table of directory?)
 
 
 
-### **Our Roles**
+### **Our Roles and Respon**
 [[Change Management]]
 > - Prepare, coordinate and facilitate weekly Change Advisory Board (CAB) meetings with all Information Technology Services Directorate (ITSD) team leads to discuss and approve Requests for Change (RFC).
 > - Prepare, coordinate and facilitate ad Ad hoc and/or an Emergency CAB (eCAB) meetings. 
