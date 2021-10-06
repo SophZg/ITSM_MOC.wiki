@@ -10,9 +10,10 @@ As part of the Information Technology Services Directorate (ITSD), the Informati
 lorem ipsum (table of directory?)
 
 
-| Department| Name | Role | Contact Info |
-| ----------- | ---- | ---- | ------------ |
-| IT A | --   | --   | --            |
+| Department                 | Name | Role | Contact Info |
+| -------------------------- | ---- | ---- | ------------ |
+| IT Asset Management (ITAM) | --   | --   | --           |
+| Change Management                           |      |      |              |
 
 
 
