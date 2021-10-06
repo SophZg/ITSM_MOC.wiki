@@ -12,8 +12,8 @@ lorem ipsum (table of directory?)
 
 | Department                 | Name | Role | Contact Info |
 | -------------------------- | ---- | ---- | ------------ |
-| IT Asset Management (ITAM) | --   | --   | --           |
-| Change Management                           |      |      |              |
+| IT Asset Management (ITAM) | --   | --   | [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)         |
+| Change Management          |      |      |  [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)             |
 
 
 
