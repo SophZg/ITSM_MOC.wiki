@@ -10,10 +10,10 @@ As part of the Information Technology Services Directorate (ITSD), the Informati
 lorem ipsum (table of directory?)
 
 
-| Department                 | Name | Role | Contact Info |
-| -------------------------- | ---- | ---- | ------------ |
-| IT Asset Management (ITAM) | --   | --   | [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)         |
-| Change Management          |      |      |  [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)             |
+| Department                 | Name | Role | Contact Info                                                              |
+| -------------------------- | ---- | ---- | ------------------------------------------------------------------------- |
+| IT Asset Management (ITAM) | --   | --   | [cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca) |
+| Change Management          |      |      | [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)     |
 
 
 

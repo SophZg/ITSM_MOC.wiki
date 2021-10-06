@@ -10,7 +10,7 @@
           "type": "markdown",
           "state": {
             "file": "Home.md",
-            "mode": "source"
+            "mode": "preview"
           }
         }
       }
@@ -142,9 +142,9 @@
   "active": "fe391eef41647b0f",
   "lastOpenFiles": [
     "Home.md",
-    "Incident Management.md",
     "Asset Management.md",
     "Change Management.md",
+    "Incident Management.md",
     "ITSM Tool Business Care.md",
     "Untitled.md",
     "INDEX.md",
