@@ -7,14 +7,25 @@ email: [cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca)
 
 ---
 ### **Goals**
->The main goals of  IT Asset Management (ITAM) is to ensure standardized methods are deployed to ensure prompt handling of IT assets,  minimize costs, increase agility and reduce risks.  Our team employ a framework  and set of processes to strategically track and manage the financial, physical, licensing and contractual aspects of IT assets thorough their life cycle. 
+>The main goals of  IT Asset Management (ITAM) is to ensure standardized methods are deployed to ensure prompt handling of IT assets,  cost reduction of IT assets through consistent review, improved software compliance, better data security and improved communication between PSC units.  Our team employ a framework  and set of processes to strategically track and manage the financial, physical, licensing and contractual aspects of IT assets thorough their life cycle. 
 
 ### **Objectives**
-> Asset Management involves the process of developing and/or acquiring IT assets and their enhancements or maintenance. Processes in this group include acquire and maintain application software, plan and approve hardware asset, enable operation and approve use of IT resources, and manage service and program licenses.
+> Asset Management involves the process of developing and/or acquiring IT assets and their enhancements or maintenance. Processes in this group include acquire and maintain application software, plan and approve hardware asset, enable operation and approve use of IT resources, and manage service and program licenses. Software asset management and hardware asset management are subsets of ITAM. 
+
+
 
 ---
+# Scope of IT Asset Management
+The ITAM process scope will cover management of all IT Services and Configuration Items (CI) in production environment (software, hardware, the cloud).  A configuration item (CI) is a service asset that needs to be managed in order to deliver an IT service. ITAM can also manage assets in the non-production environments (Development, Test, etc.).
+
+Other services include the following:
+- Changes to ITAM processes and documentation.
+- Managing new assets request
+- Maintaining and upgrading current assets
+- Decommissioning assets 
 
 ### Service Catalogue 
+
 - [Software Contract Renewal Tracking Sheet](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11865284)
 - [BRD Tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11574539)
 -
