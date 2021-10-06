@@ -28,8 +28,8 @@ lorem ipsum (table of directory?)
  > - Prepare, coordinate and facilitate a bi-weekly Business Operations meeting with Shared Services Canada's (SSC) Service Delivery Management (SDM) and PSC team leads to go over Business Required Documents (BRD).
 > - Create and update all PSC Business Requirement Documents (BRDs) and submit to SSC' SDM.
 > - Develop Software Asset Management Documentations  (SAM Documents).
->  - Develop Hardware Asset Management Documentations (HAM Documents).
->  - Create and develop IT Software Renewal Processes Approvals.
+>  -Develop Hardware Asset Management Documentations (HAM Documents).
+>  -Create and develop IT Software Renewal Processes Approvals.
 >  - Purchase new Software.
 >  - Purchase new IT hardware assets.
 > - Renew all software maintenance contracts.
@@ -42,6 +42,7 @@ lorem ipsum (table of directory?)
 > - Conduct analysis of new hardware and software assets (to ensure their suitability with the PSC environment)  before granting technical approvals.
 > - Provide technical approvals for all new or existing IT equipment or software.
 > - Manage IT Asset management mailbox.
+> -
 
 ### Get Started
 To get started, browse the following directories to learn about the services available. 
