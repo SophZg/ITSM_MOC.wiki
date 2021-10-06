@@ -31,12 +31,19 @@ Other possible changes that are not in scope include the following:
 
 ---
 # GCDocs Quick Access Links
-[Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
-[CAB Documents](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397950&objAction=browse&viewType=1)
-[RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=10511817&objAction=browse&viewType=1)
-[RFC Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
-[SSC Weekly Reports](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2060025&objAction=browse&viewType=1)
+- [Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
+- [CAB Documents](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397950&objAction=browse&viewType=1)
+- [RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=10511817&objAction=browse&viewType=1)
+- [RFC Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
+- [SSC Weekly Reports](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2060025&objAction=browse&viewType=1)
 
+- Change Advisory Board (CAB)  to approve Requests for Change (RFC)
+	-  [CAB Meeting](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12138044) for Reports and Trackers as well as SSC RFC Weekly Reports
+	- [RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11937058) List of RFCs submitted for 2020-2021
+		- Preview:
+### Tools and Templates
+-   [RFC Template]([https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
+-   [PSC ITSD Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
  # Common Requests
 
 
