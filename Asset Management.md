@@ -48,7 +48,7 @@ Hardware (HAM)
 - Hardware Asset Management (HAM) Training:  [GCDocs  Training HAM folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12137961)
 - Software Asset Management (SAM) Procurement [GCDocs SAM Procurement Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12359084) contains all software related documentation classified by fiscal year
 - 
-
+---
 ### Support Contact
 ITSM GMTI/ITAM (CFP/PSC)
 [cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca)
