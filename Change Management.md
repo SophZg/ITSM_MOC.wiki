@@ -40,10 +40,10 @@ Other possible changes that are not in scope include the following:
 - Change Advisory Board (CAB)  to approve Requests for Change (RFC)
 	-  [CAB Meeting](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12138044) for Reports and Trackers as well as SSC RFC Weekly Reports
 	- [RFC](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11937058) List of RFCs submitted for 2020-2021
-		- Preview:
-### Tools and Templates
--   [RFC Template]([https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
--   [PSC ITSD Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
+		
+- Tools and Templates
+	-   [RFC Template]([https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/542108)
+	-   [PSC ITSD Change Management Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/Overview/12785207)
  # Common Requests
 
 
