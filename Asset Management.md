@@ -35,7 +35,7 @@ Asset Management:   [GCDocs Asset Management Folder]](https://gcdocs.gc.ca/psc-c
 
 - [Software (SAM) Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=9927389&objAction=browse&viewType=1)
 	-  [SAM Procurement Documentation Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12359084) contains all software related documentation classified by fiscal year
-	- [Software Contract Renewal Tracking Sheet](           [https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12001770](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12001770))
+	- [Software Contract Renewal Tracking Sheet](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12001770)
 	- [Existing Software Support Renewal Maintenance Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11808406)
 	- [Extra Software License Purchase Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11805781)
 	- [New Software Request](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11809819)  for new software purchase
