@@ -47,8 +47,6 @@ Asset Management:   [GCDocs Asset Management Folder]](https://gcdocs.gc.ca/psc-c
 	- [Business Operations Meeting-Partnership Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=397639&objAction=browse&sort=name&viewType=1) PSC bi-weekly Business Operations meeting with SSC SDMS and PSC team leads
 		-  Business Requirements Documents (BRD) to be submitted to SSC SDM
 			-  [BRD Folders](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=2058484&objAction=browse&sort=name&viewType=1)
-			-  [BRD tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11109554)
-			- [BRD Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11807709)
 			- [BRD Template](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/10293096)
 			- [BRD Tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11574539)
 	- [SLA Renewal Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11807710)
