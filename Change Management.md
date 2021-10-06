@@ -16,11 +16,6 @@ email:   [cfp.cet-cab.psc@cfp-psc.gc.ca](mailto:cfp.cet-cab.psc@cfp-psc.gc.ca)
 > - Optimize overall business risk.
 > - Ensure standardized methods and techniques are used for efficient and prompt handling of all changes to IT Services to meet any agreed service levels and to prevent the occurrence of any change-related incidents.
 
-
-> - Prepare, coordinate and facilitate a weekly Change Advisory Board meeting with all ITSD team leads to discuss and approve Requests for Change (RFCs)
-> - Prepare, coordinate and facilitate ad Ad hoc and/or an Emergency CAB meetings. 
->  - Manage Change Management mailbox
->  - Manage remedy Ticketing System (change management group)
 ---
 
 # Scope of Change Management
