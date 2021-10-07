@@ -75,6 +75,7 @@ Asset Management:   [GCDocs Asset Management Folder](https://gcdocs.gc.ca/psc-cf
 -   [Cloud Software Support Maintenance Renewal](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11805780)
 #### How to Request Decommissioning
 ##### Decommissioning Process Overview
+![](--uploads/Pasted%20image%2020211007093436.png)
 
 | Steps                    | Description                                                                                                                                                                                                                                                                                                                                                                         |     |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -84,7 +85,7 @@ Asset Management:   [GCDocs Asset Management Folder](https://gcdocs.gc.ca/psc-cf
 | Execution                | The changes to the PSC operations infrastructure are presented at the ITSD Change Approval Board (CAB).                                                                                                                                                                                                                                                                  |     
 
 ##### Detailed Asset Decommissioning Process Lifecycle Flowchart
-
+![](--uploads/Pasted%20image%2020211007093250.png)
 ### Support Contact
 ITSM GMTI/ITAM (CFP/PSC)
 [cfp.gmti-itam.psc@cfp-psc.gc.ca](mailto:cfp.gmti-itam.psc@cfp-psc.gc.ca)
