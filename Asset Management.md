@@ -84,7 +84,6 @@ Asset Management:   [GCDocs Asset Management Folder](https://gcdocs.gc.ca/psc-cf
 | Execution                | The changes to the PSC operations infrastructure are presented at the ITSD Change Approval Board (CAB).                                                                                                                                                                                                                                                                  |     
 
 ##### Detailed Asset Decommissioning Process Lifecycle Flowchart
-![Decommissioning Flowchart](--uploads/Pasted%20image%2020211007085340.png)
 
 ### Support Contact
 ITSM GMTI/ITAM (CFP/PSC)
