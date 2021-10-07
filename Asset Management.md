@@ -28,8 +28,8 @@ Other services include the following:
 - [Reports and Trackers](https://gcdocs.gc.ca/psc-cfp/llisapi.dll?func=ll&objId=12139678&objAction=browse&viewType=1)
 	- [PSC Software Tracking List](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11865284) contains information on software and Technical Authority (TA)
 - [IT Software Inventory ](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12487887)  from ASD, COTS, Information Management(IM), Enterprise Arch (EA), Helpdesk etc.
--[ITSM SAM Procurement Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12359084 ) archive documented by fiscal year
--  [BRD Tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11574539)  for CAB meetings
+- [ITSM SAM Procurement Folder](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/12359084 ) archive documented by fiscal year
+- [BRD Tracker](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11574539)  for CAB meetings
 
 
 ### GCDocs Quick Access Links
