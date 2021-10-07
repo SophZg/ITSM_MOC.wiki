@@ -64,7 +64,8 @@ Asset Management:   [GCDocs Asset Management Folder](https://gcdocs.gc.ca/psc-cf
 - [Extra Software License Purchase Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11805781)
 - [New Software Request Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11809819)  to request new software purchase
 - [SLA Renewal Process](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/link/11807710)
-- [IT Helpdesk List of Equipment During COVID-19](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/10721614)
+- [IT Helpdesk List of Equipmen](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/10721614) archived
+- 
 - [Pre-approved IT Equipment](https://gcdocs.gc.ca/psc-cfp/llisapi.dll/properties/11236933)
 ---
 
